@@ -1139,6 +1139,193 @@
    "fx": "sh1589.svga",
    "free": 1,
    "tag": "NEW"
+  },
+  {
+   "id": "sh0076",
+   "n": "Lantern Moon Festival",
+   "p": 1500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0076.png",
+   "fx": "sh0076.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0313",
+   "n": "Aegean Island",
+   "p": 6000,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0313.png",
+   "fx": "sh0313.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0350",
+   "n": "Dinghai Shenzhen",
+   "p": 50000,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0350.png",
+   "fx": "sh0350.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0358",
+   "n": "Fenglinwan",
+   "p": 3000,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0358.png",
+   "fx": "sh0358.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0412",
+   "n": "Pipa Girl",
+   "p": 1500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0412.png",
+   "fx": "sh0412.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0442",
+   "n": "Wisteria Samurai",
+   "p": 1500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0442.png",
+   "fx": "sh0442.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0443",
+   "n": "Xingyue Cup",
+   "p": 12000,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0443.png",
+   "fx": "sh0443.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0740",
+   "n": "Ramadan Crescent",
+   "p": 1500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0740.png",
+   "fx": "sh0740.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0746",
+   "n": "World Cup Pup",
+   "p": 500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0746.png",
+   "fx": "sh0746.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0811",
+   "n": "Kuwait Towers Night",
+   "p": 1500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0811.png",
+   "fx": "sh0811.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0812",
+   "n": "Bangladesh Flag Wave",
+   "p": 500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0812.png",
+   "fx": "sh0812.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0839",
+   "n": "Diya Glow Diwali Gift",
+   "p": 500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0839.png",
+   "fx": "sh0839.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0840",
+   "n": "Akash Kandil Lantern Gift",
+   "p": 500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0840.png",
+   "fx": "sh0840.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0841",
+   "n": "Rangoli Bloom Diwali Gift",
+   "p": 500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0841.png",
+   "fx": "sh0841.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0842",
+   "n": "Phuljhari Night Fireworks",
+   "p": 3000,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0842.png",
+   "fx": "sh0842.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0843",
+   "n": "Lakshmi Kalash Fireworks",
+   "p": 3000,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0843.png",
+   "fx": "sh0843.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0919",
+   "n": "Thanksgiving Pumpkin Pie Gift",
+   "p": 1500,
+   "tab": [
+    "c"
+   ],
+   "icon": "sh0919.png",
+   "fx": "sh0919.svga",
+   "free": 1
   }
  ]
 }
