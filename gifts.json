@@ -2041,6 +2041,435 @@
    "icon": "sh0698.png",
    "fx": "sh0698.svga",
    "free": 0
+  },
+  {
+   "id": "sh0066",
+   "n": "Halloween Witch Moon",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0066.png",
+   "fx": "sh0066.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0081",
+   "n": "Halloween Witch",
+   "p": 500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0081.png",
+   "fx": "sh0081.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0082",
+   "n": "Cosmic Eye Portal",
+   "p": 50000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0082.png",
+   "fx": "sh0082.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0088",
+   "n": "Crystal Castle II",
+   "p": 6000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0088.png",
+   "fx": "sh0088.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0228",
+   "n": "Magic Bottle",
+   "p": 6000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0228.png",
+   "fx": "sh0228.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0231",
+   "n": "Rainbow Pegasus",
+   "p": 6000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0231.png",
+   "fx": "sh0231.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0254",
+   "n": "Haunted Castle Road",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0254.png",
+   "fx": "sh0254.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0295",
+   "n": "Ice Princess",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0295.png",
+   "fx": "sh0295.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0296",
+   "n": "Deer God Under The Tree",
+   "p": 12000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0296.png",
+   "fx": "sh0296.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0300",
+   "n": "Magic Carpet",
+   "p": 500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0300.png",
+   "fx": "sh0300.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0302",
+   "n": "Meteor Shower",
+   "p": 12000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0302.png",
+   "fx": "sh0302.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0306",
+   "n": "Wish Light",
+   "p": 12000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0306.png",
+   "fx": "sh0306.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0317",
+   "n": "Angel Piggy",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0317.png",
+   "fx": "sh0317.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0325",
+   "n": "Ice And Snow Castle",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0325.png",
+   "fx": "sh0325.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0328",
+   "n": "Butterfly Fairy",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0328.png",
+   "fx": "sh0328.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0331",
+   "n": "Castle",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0331.png",
+   "fx": "sh0331.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0334",
+   "n": "Clear Phantom Feather",
+   "p": 12000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0334.png",
+   "fx": "sh0334.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0343",
+   "n": "Crystal Pendant",
+   "p": 500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0343.png",
+   "fx": "sh0343.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0344",
+   "n": "Crystal Pinwheel",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0344.png",
+   "fx": "sh0344.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0355",
+   "n": "Elf",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0355.png",
+   "fx": "sh0355.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0357",
+   "n": "Fairy Wand",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0357.png",
+   "fx": "sh0357.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0383",
+   "n": "Goblin Castle",
+   "p": 6000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0383.png",
+   "fx": "sh0383.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0385",
+   "n": "Goddess",
+   "p": 500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0385.png",
+   "fx": "sh0385.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0386",
+   "n": "Goddess Bag",
+   "p": 500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0386.png",
+   "fx": "sh0386.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0391",
+   "n": "Horror Castle",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0391.png",
+   "fx": "sh0391.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0393",
+   "n": "Ice Castle",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0393.png",
+   "fx": "sh0393.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0410",
+   "n": "Moon Goddess II",
+   "p": 6000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0410.png",
+   "fx": "sh0410.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0422",
+   "n": "Sailor Moon",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0422.png",
+   "fx": "sh0422.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0423",
+   "n": "Sakura Meteor",
+   "p": 6000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0423.png",
+   "fx": "sh0423.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0431",
+   "n": "Star And Moon Crystal",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0431.png",
+   "fx": "sh0431.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0433",
+   "n": "Starry Sky Secret Realm",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0433.png",
+   "fx": "sh0433.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0437",
+   "n": "Mask",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0437.png",
+   "fx": "sh0437.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0593",
+   "n": "Cutie Ghost Sound",
+   "p": 6000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0593.png",
+   "fx": "sh0593.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0594",
+   "n": "Cutie Ghost",
+   "p": 6000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0594.png",
+   "fx": "sh0594.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0595",
+   "n": "Grim Reaper",
+   "p": 3000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0595.png",
+   "fx": "sh0595.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0620",
+   "n": "Enchanted Forest Gate",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0620.png",
+   "fx": "sh0620.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0626",
+   "n": "Rainbow Unicorn",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0626.png",
+   "fx": "sh0626.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0775",
+   "n": "Halo Ghost",
+   "p": 25000,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0775.png",
+   "fx": "sh0775.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0782",
+   "n": "Crystal Wind Chime",
+   "p": 1500,
+   "tab": [
+    "m"
+   ],
+   "icon": "sh0782.png",
+   "fx": "sh0782.svga",
+   "free": 1
   }
  ]
 }
