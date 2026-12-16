@@ -3319,28 +3319,6 @@
    "free": 1
   },
   {
-   "id": "sh0729",
-   "n": "Wink Kiss Emoji",
-   "p": 500,
-   "tab": [
-    "cp"
-   ],
-   "icon": "sh0729.png",
-   "fx": "sh0729.svga",
-   "free": 1
-  },
-  {
-   "id": "sh0730",
-   "n": "Blowing Kiss Emoji",
-   "p": 500,
-   "tab": [
-    "cp"
-   ],
-   "icon": "sh0730.png",
-   "fx": "sh0730.svga",
-   "free": 1
-  },
-  {
    "id": "sh0743",
    "n": "Kissy Leopard",
    "p": 500,
@@ -3362,6 +3340,171 @@
    "fx": "sh1586.svga",
    "free": 1,
    "tag": "NEW"
+  },
+  {
+   "id": "sh0013",
+   "n": "Lucky 69",
+   "p": 1500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0013.png",
+   "fx": "sh0013.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0019",
+   "n": "Lucky Fairy Wand",
+   "p": 12000,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0019.png",
+   "fx": "sh0019.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0020",
+   "n": "Super 666",
+   "p": 6000,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0020.png",
+   "fx": "sh0020.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0024",
+   "n": "Emerald Clover",
+   "p": 500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0024.png",
+   "fx": "sh0024.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0068",
+   "n": "Golden Treasure Shell",
+   "p": 1500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0068.png",
+   "fx": "sh0068.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0142",
+   "n": "Lucky Number Slot",
+   "p": 500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0142.png",
+   "fx": "sh0142.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0224",
+   "n": "God of Wealth",
+   "p": 6000,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0224.png",
+   "fx": "sh0224.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0286",
+   "n": "Lucky",
+   "p": 1500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0286.png",
+   "fx": "sh0286.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0362",
+   "n": "Four Leaf Clover",
+   "p": 500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0362.png",
+   "fx": "sh0362.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0369",
+   "n": "Lucky Balloons",
+   "p": 1500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0369.png",
+   "fx": "sh0369.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0375",
+   "n": "Call Me 666",
+   "p": 500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0375.png",
+   "fx": "sh0375.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0384",
+   "n": "God Of Wealth Arrives",
+   "p": 1500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0384.png",
+   "fx": "sh0384.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0409",
+   "n": "Money Gun",
+   "p": 500,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0409.png",
+   "fx": "sh0409.svga",
+   "free": 1
+  },
+  {
+   "id": "sh0414",
+   "n": "Prosperous City",
+   "p": 50000,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0414.png",
+   "fx": "sh0414.svga",
+   "free": 0
+  },
+  {
+   "id": "sh0699",
+   "n": "Golden Money Tree",
+   "p": 6000,
+   "tab": [
+    "l"
+   ],
+   "icon": "sh0699.png",
+   "fx": "sh0699.svga",
+   "free": 1
   }
  ]
 }
