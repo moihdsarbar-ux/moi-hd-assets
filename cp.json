@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "cost_make": 100000,
+ "cost_cancel": 50000,
+ "bg": "cp_bg.svga",
+ "emoji": [
+  "sh0729.svga",
+  "sh0730.svga"
+ ],
+ "levels": [
+  {
+   "lv": 1,
+   "name": "First Spark",
+   "bn": "প্রথম স্ফুলিঙ্গ",
+   "pts": 0,
+   "card": "sh1104.svga",
+   "bubble": "sh1105.svga",
+   "medal": "sh1106.svga",
+   "pair": "sh1107.svga",
+   "bar": "sh1108.svga",
+   "seat": "sh1109.svga",
+   "single": "sh1110.svga"
+  },
+  {
+   "lv": 2,
+   "name": "Sweetheart",
+   "bn": "প্রিয়তম",
+   "pts": 100000,
+   "card": "sh1136.svga",
+   "bubble": "sh1137.svga",
+   "medal": "sh1138.svga",
+   "pair": "sh1139.svga",
+   "bar": "sh1140.svga",
+   "seat": "sh1141.svga",
+   "single": "sh1142.svga"
+  },
+  {
+   "lv": 3,
+   "name": "Promise",
+   "bn": "প্রতিশ্রুতি",
+   "pts": 500000,
+   "card": "sh1121.svga",
+   "bubble": "sh1122.svga",
+   "medal": "sh1123.svga",
+   "pair": "sh1124.svga",
+   "bar": "sh1125.svga",
+   "seat": "sh1126.svga",
+   "single": "sh1127.svga"
+  },
+  {
+   "lv": 4,
+   "name": "Devotion",
+   "bn": "নিষ্ঠা",
+   "pts": 2000000,
+   "card": "sh1088.svga",
+   "bubble": "sh1089.svga",
+   "medal": "sh1090.svga",
+   "pair": "sh1091.svga",
+   "bar": "sh1092.svga",
+   "seat": "sh1093.svga",
+   "single": "sh1094.svga"
+  },
+  {
+   "lv": 5,
+   "name": "Passion",
+   "bn": "আবেগ",
+   "pts": 5000000,
+   "card": "sh1114.svga",
+   "bubble": "sh1115.svga",
+   "medal": "sh1116.svga",
+   "pair": "sh1117.svga",
+   "bar": "sh1118.svga",
+   "seat": "sh1119.svga",
+   "single": "sh1120.svga"
+  },
+  {
+   "lv": 6,
+   "name": "Eternal",
+   "bn": "চিরন্তন",
+   "pts": 15000000,
+   "card": "sh1095.svga",
+   "bubble": "sh1096.svga",
+   "medal": "sh1097.svga",
+   "pair": "sh1098.svga",
+   "bar": "sh1099.svga",
+   "seat": "sh1100.svga",
+   "single": "sh1101.svga"
+  },
+  {
+   "lv": 7,
+   "name": "Soulbound",
+   "bn": "আত্মার বাঁধন",
+   "pts": 50000000,
+   "card": "sh1129.svga",
+   "bubble": "sh1130.svga",
+   "medal": "sh1131.svga",
+   "pair": "sh1132.svga",
+   "bar": "sh1133.svga",
+   "seat": "sh1134.svga",
+   "single": "sh1135.svga"
+  }
+ ],
+ "moments": {
+  "ring": "sh1128.svga",
+  "arch": "sh1152.svga",
+  "heart": "sh1113.svga",
+  "letter": "sh1111.svga",
+  "entry": "sh1087.svga",
+  "crest": "sh1086.svga",
+  "burst": "sh1112.svga"
+ },
+ "top": {
+  "t1c": "sh1143.svga",
+  "t1s": "sh1145.svga",
+  "t2c": "sh1146.svga",
+  "t2s": "sh1148.svga",
+  "t3s": "sh1151.svga",
+  "exs": "sh1103.svga",
+  "t3c": "sh1149.svga",
+  "exc": "sh1102.svga"
+ },
+ "plates": {
+  "p3": "sh1150.svga",
+  "p2": "sh1147.svga",
+  "p1": "sh1144.svga"
+ }
+}
